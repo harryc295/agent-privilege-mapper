@@ -1,0 +1,22 @@
+{
+  "agent_name": "research-assistant",
+  "tools": [
+    {
+      "type": "custom",
+      "name": "read_internal_docs",
+      "description": "Read internal company documents by ID",
+      "capabilities": ["reads_private_data"]
+    },
+    {"type": "web_fetch_20260209", "name": "web_fetch"},
+    {"type": "text_editor_20250728", "name": "str_replace_based_edit_tool"},
+    {
+      "type": "custom",
+      "name": "post_to_slack",
+      "description": "Post a message to a Slack channel"
+    },
+    {"type": "mcp_toolset", "mcp_server_name": "github"}
+  ],
+  "mcp_servers": [
+    {"type": "url", "name": "github", "url": "https://api.githubcopilot.com/mcp/"}
+  ]
+}
